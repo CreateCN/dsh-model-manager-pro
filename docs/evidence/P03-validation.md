@@ -28,4 +28,11 @@ DSH、LLM、Agent、Session、credentials、llm-pi-ai wrapper：0.2.2-rc.5；Cor
 - 原Provider使用官方插件而非替身；仅服务器Mock。只在隔离Context临时写入合成凭证，用户的原Provider与凭证未读取/写入。
 - 双层waterfall、固定controls与replay降级限制见 [ADR-0004](../adr/0004-p03-bounded-native-delegation.md)。浏览器页面点选、Go、12组合、完整事务等不在本票已通过结论中。
 
-双轴审查及干净提交快照结果完成后补记。原13个未提交规划文件按启动备份逐字节核验；PR23保持OPEN及原head/updatedAt。
+## 独立审查与干净快照
+
+- Standards：初审0明确违规、1低优先级重复搭建建议；两个案例改用已有setup后，复核0明确违规、0未解决异味。
+- Spec：最终0验收阻断，独立复跑17项测试及真实Agent脚本；额外在原生最终Adapter边界验证合法replay恢复、错误version/target剥离。原Provider卸载后的prepared文本仍完成，但历史replay按当前注册表降级，已在实施文档明确列为M0限制。
+- 从提交e7449b3创建干净快照，独立npm ci --ignore-scripts（workspace cache）、typecheck、build、29默认测试、17项P03、format、test:host、P03 native全部通过。
+- pack dry-run包含30文件，排除私有docx、.agents、测试源码、node_modules，并包含ADR-0004。仅产物检查，未发布。
+
+原13个未提交规划文件按启动备份逐字节核验，status/diff/index一致；PR23保持OPEN及原head/updatedAt。
