@@ -22,6 +22,7 @@ for (const [scenario, diagnostic] of [
   ["aborted", /Mock verification requires a normal stop/],
   ["truncated", /Mock verification requires complete text/],
   ["unclosed", /Mock verification requires a complete text block/],
+  ["wrong-index", /Mock verification requires matching text block indices/],
 ] as const) {
   test(`Host verification CLI exits nonzero for ${scenario} output`, () => {
     const result = runCli(scenario);

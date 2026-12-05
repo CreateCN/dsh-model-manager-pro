@@ -9,7 +9,9 @@ LlmRuntime.prototype.prepareCall = async function (...args) {
   return {
     ...prepared,
     async *stream() {
-      if (["truncated", "unclosed", "split"].includes(scenario)) {
+      if (
+        ["truncated", "unclosed", "wrong-index", "split"].includes(scenario)
+      ) {
         const fragments =
           scenario === "truncated" ? ["P01 Mock"] : ["P01 ", "Mock ", "ready."];
         yield { type: "block-start", index: 0, blockType: "text" };
@@ -18,7 +20,7 @@ LlmRuntime.prototype.prepareCall = async function (...args) {
         if (scenario !== "unclosed") {
           yield {
             type: "block-end",
-            index: 0,
+            index: scenario === "wrong-index" ? 1 : 0,
             block: { type: "text", text: fragments.join("") },
           };
         }

@@ -41,12 +41,33 @@ try {
     "P01 Mock ready.",
     "Mock verification requires complete text",
   );
-  const blocks = chunks
-    .filter((chunk) => chunk.type === "block-end")
-    .map((chunk) => chunk.block);
+  const content = chunks.filter((chunk) => chunk.type !== "usage");
+  const start = content[0];
+  const end = content.at(-2);
+  assert.ok(
+    start?.type === "block-start" && start.blockType === "text",
+    "Mock verification requires a text block start",
+  );
+  assert.ok(
+    end?.type === "block-end",
+    "Mock verification requires a complete text block",
+  );
+  assert.equal(
+    end.index,
+    start.index,
+    "Mock verification requires matching text block indices",
+  );
+  assert.ok(
+    content
+      .slice(1, -2)
+      .every(
+        (chunk) => chunk.type === "text-delta" && chunk.index === start.index,
+      ),
+    "Mock verification requires ordered text deltas for the same block",
+  );
   assert.deepEqual(
-    blocks,
-    [{ type: "text", text: "P01 Mock ready." }],
+    end.block,
+    { type: "text", text: "P01 Mock ready." },
     "Mock verification requires a complete text block",
   );
   await mounted.dispose();
