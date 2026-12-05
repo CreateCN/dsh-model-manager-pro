@@ -9,6 +9,7 @@
 | `npm run build` | 生成可加载 Host JS/d.ts | exit 0 |
 | 各 `*.test.ts` 单文件 | 每个 TDD tracer 先红后绿 | 目录/解析/流式/工具错误/取消/controls 逐项留过失败后通过；生命周期初次即通过 |
 | `npm test` | 7 个公共边界行为通过 | pass 7，fail 0，skip 0 |
+| `git archive HEAD` 的干净快照中重跑 install/typecheck/build/test/test:host/format:check | 不依赖用户未提交规划或本机遗留应用文件 | 全部 exit 0，7 tests；快照只含提交 `0033aa3` 的文件 |
 | `npm run format:check` | source/tests/scripts/JSON/YAML 格式一致 | All matched files use Prettier code style |
 | `npm run test:host` | 真实 Cordis/LLM service、目录、prepared stream 与清理 | exit 0；一个模型，4 chunks，原 Provider list 恢复 |
 | `npm pack --dry-run --json` | 白名单不含私有文档、node_modules 或本地状态 | 原创 JS/d.ts、patch、许可和指定文档；无 bundled dependencies；不是发布 |
