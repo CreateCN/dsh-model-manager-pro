@@ -1,0 +1,9 @@
+{
+  "probe": "P01 cleanup",
+  "observedAt": "2026-12-05T07:00:06.828Z",
+  "providerSettingsSha256": "19e337973471c73b80d262b3b91f5de8af1da14d402db09884b6a3f54721d0c5",
+  "originalCatalogSha256": "2bb0ae43137a4c9765af98aa7ec36f00f4d25ed9291712b0cec07e4a9b493200",
+  "defaultSelectionSha256": "9ff1d4a19470135fe6107fbd4ac6bc9ab0b0f122a26d57964f26935f2bce445c",
+  "matchesBaseline": true,
+  "mockAbsent": true
+}
