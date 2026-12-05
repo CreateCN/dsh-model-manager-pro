@@ -33,6 +33,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/integration/*.test.ts",
     "test:host": "node --experimental-strip-types scripts/verify-host.ts",
+    "test:p02:native": "node --experimental-strip-types scripts/p02-native-selection.ts",
     "format": "prettier --write src tests scripts package.json tsconfig*.json cordis.patch.yml",
     "format:check": "prettier --check src tests scripts package.json tsconfig*.json cordis.patch.yml"
   },
