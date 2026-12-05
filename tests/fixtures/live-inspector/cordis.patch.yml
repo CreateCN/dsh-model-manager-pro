@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-model-manager-p01-inspector
+      name: dsh-model-manager-p01-inspector
+      config: {}
