@@ -1,6 +1,6 @@
 # Third-party notices
 
-The P01 and P02 adapters, tests and scripts are original MIT code by CreateCN. No community model-manager implementation, models.dev dataset, logo, or pi-ai implementation is copied into this package.
+The P01, P02 and P03 adapters, tests and scripts are original MIT code by CreateCN. No community model-manager implementation, models.dev dataset, logo, or pi-ai implementation is copied into this package.
 
 Runtime interfaces are supplied by the Host as peer dependencies:
 

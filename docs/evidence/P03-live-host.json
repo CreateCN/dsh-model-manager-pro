@@ -1,0 +1,322 @@
+{
+  "probe": "P03 live Host → isolated original pi-ai/credential provider",
+  "observedAt": "2026-12-05T08:51:07.957Z",
+  "node": "v24.18.1",
+  "nativeGroup": {
+    "id": "dsh-model-manager-p03",
+    "name": "dsh-model-manager-p03",
+    "models": [
+      {
+        "id": "p03-virtual",
+        "name": "P03 Parameter VirtualModel (Mock)",
+        "reasoning": {
+          "efforts": [
+            {
+              "id": "medium",
+              "name": "medium (fixture)"
+            },
+            {
+              "id": "high",
+              "name": "high (fixture)"
+            },
+            {
+              "id": "xhigh",
+              "name": "xhigh (fixture)"
+            }
+          ],
+          "defaultEffort": "high"
+        }
+      }
+    ]
+  },
+  "runs": [
+    {
+      "selection": {
+        "provider": "dsh-model-manager-p03",
+        "model": "p03-virtual",
+        "reasoningEffort": "medium",
+        "maxTokens": 256
+      },
+      "chunks": [
+        {
+          "type": "block-start",
+          "index": 0,
+          "blockType": "text"
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "P03 "
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "text ready."
+        },
+        {
+          "type": "block-end",
+          "index": 0,
+          "block": {
+            "type": "text",
+            "text": "P03 text ready."
+          }
+        },
+        {
+          "type": "usage",
+          "usage": {
+            "inputTokens": 12,
+            "outputTokens": 8,
+            "totalTokens": 20
+          }
+        },
+        {
+          "type": "finish",
+          "reason": {
+            "kind": "stop"
+          },
+          "replayState": {
+            "response": {
+              "p03Delegate": {
+                "version": 1,
+                "provider": "p03-original",
+                "model": "p03-wire-model",
+                "response": {
+                  "kind": "pi-ai",
+                  "version": 2,
+                  "api": "openai-completions",
+                  "provider": "p03-original",
+                  "model": "p03-wire-model",
+                  "responseId": "p03-completion",
+                  "stopReason": "stop"
+                }
+              }
+            },
+            "blocks": [
+              {
+                "type": "text"
+              }
+            ]
+          }
+        }
+      ],
+      "wire": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "body": {
+          "model": "p03-wire-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "P03 synthetic live probe"
+            }
+          ],
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "max_tokens": 256,
+          "reasoning_effort": "medium"
+        },
+        "userAgent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness) dsh-profile/web",
+        "authenticated": true
+      }
+    },
+    {
+      "selection": {
+        "provider": "dsh-model-manager-p03",
+        "model": "p03-virtual",
+        "reasoningEffort": "high",
+        "maxTokens": 256
+      },
+      "chunks": [
+        {
+          "type": "block-start",
+          "index": 0,
+          "blockType": "text"
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "P03 "
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "text ready."
+        },
+        {
+          "type": "block-end",
+          "index": 0,
+          "block": {
+            "type": "text",
+            "text": "P03 text ready."
+          }
+        },
+        {
+          "type": "usage",
+          "usage": {
+            "inputTokens": 12,
+            "outputTokens": 8,
+            "totalTokens": 20
+          }
+        },
+        {
+          "type": "finish",
+          "reason": {
+            "kind": "stop"
+          },
+          "replayState": {
+            "response": {
+              "p03Delegate": {
+                "version": 1,
+                "provider": "p03-original",
+                "model": "p03-wire-model",
+                "response": {
+                  "kind": "pi-ai",
+                  "version": 2,
+                  "api": "openai-completions",
+                  "provider": "p03-original",
+                  "model": "p03-wire-model",
+                  "responseId": "p03-completion",
+                  "stopReason": "stop"
+                }
+              }
+            },
+            "blocks": [
+              {
+                "type": "text"
+              }
+            ]
+          }
+        }
+      ],
+      "wire": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "body": {
+          "model": "p03-wire-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "P03 synthetic live probe"
+            }
+          ],
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "max_tokens": 256,
+          "reasoning_effort": "high"
+        },
+        "userAgent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness) dsh-profile/web",
+        "authenticated": true
+      }
+    },
+    {
+      "selection": {
+        "provider": "dsh-model-manager-p03",
+        "model": "p03-virtual",
+        "reasoningEffort": "xhigh",
+        "maxTokens": 256
+      },
+      "chunks": [
+        {
+          "type": "block-start",
+          "index": 0,
+          "blockType": "text"
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "P03 "
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "text ready."
+        },
+        {
+          "type": "block-end",
+          "index": 0,
+          "block": {
+            "type": "text",
+            "text": "P03 text ready."
+          }
+        },
+        {
+          "type": "usage",
+          "usage": {
+            "inputTokens": 12,
+            "outputTokens": 8,
+            "totalTokens": 20
+          }
+        },
+        {
+          "type": "finish",
+          "reason": {
+            "kind": "stop"
+          },
+          "replayState": {
+            "response": {
+              "p03Delegate": {
+                "version": 1,
+                "provider": "p03-original",
+                "model": "p03-wire-model",
+                "response": {
+                  "kind": "pi-ai",
+                  "version": 2,
+                  "api": "openai-completions",
+                  "provider": "p03-original",
+                  "model": "p03-wire-model",
+                  "responseId": "p03-completion",
+                  "stopReason": "stop"
+                }
+              }
+            },
+            "blocks": [
+              {
+                "type": "text"
+              }
+            ]
+          }
+        }
+      ],
+      "wire": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "body": {
+          "model": "p03-wire-model",
+          "messages": [
+            {
+              "role": "user",
+              "content": "P03 synthetic live probe"
+            }
+          ],
+          "stream": true,
+          "stream_options": {
+            "include_usage": true
+          },
+          "max_tokens": 256,
+          "reasoning_effort": "xhigh"
+        },
+        "userAgent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness) dsh-profile/web",
+        "authenticated": true
+      }
+    }
+  ],
+  "preservation": {
+    "providerSettingsSha256": "19e337973471c73b80d262b3b91f5de8af1da14d402db09884b6a3f54721d0c5",
+    "originalCatalogSha256": "2bb0ae43137a4c9765af98aa7ec36f00f4d25ed9291712b0cec07e4a9b493200",
+    "defaultSelectionSha256": "5328f0b95585c29b65c0d95fddde3731984e41816ea45fcc8ce0ed430b82afe5",
+    "matchesDuringMount": true
+  },
+  "originalProviderIsolation": "separate Context; real pi-ai and credentials-local with synthetic secret only",
+  "cleanup": {
+    "providerSettingsSha256": "19e337973471c73b80d262b3b91f5de8af1da14d402db09884b6a3f54721d0c5",
+    "originalCatalogSha256": "2bb0ae43137a4c9765af98aa7ec36f00f4d25ed9291712b0cec07e4a9b493200",
+    "defaultSelectionSha256": "5328f0b95585c29b65c0d95fddde3731984e41816ea45fcc8ce0ed430b82afe5",
+    "matchesBaseline": true,
+    "virtualAbsent": true
+  },
+  "passed": true
+}
