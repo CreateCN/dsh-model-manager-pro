@@ -21,7 +21,8 @@
     "docs/implementation",
     "docs/evidence",
     "docs/compliance",
-    "docs/adr/0003-p01-native-adapter-boundary.md"
+    "docs/adr/0003-p01-native-adapter-boundary.md",
+    "docs/adr/0004-p03-bounded-native-delegation.md"
   ],
   "dsh": {
     "bundle": {
@@ -34,6 +35,8 @@
     "test": "node --experimental-strip-types --test tests/integration/*.test.ts",
     "test:host": "node --experimental-strip-types scripts/verify-host.ts",
     "test:p02:native": "node --experimental-strip-types scripts/p02-native-selection.ts",
+    "test:p03": "node --experimental-strip-types --test tests/native/p03-delegation.test.ts",
+    "test:p03:native": "node --experimental-strip-types scripts/p03-native-selection.ts",
     "format": "prettier --write src tests scripts package.json tsconfig*.json cordis.patch.yml",
     "format:check": "prettier --check src tests scripts package.json tsconfig*.json cordis.patch.yml"
   },
