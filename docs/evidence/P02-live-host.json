@@ -1,0 +1,243 @@
+{
+  "probe": "P02 real Host",
+  "observedAt": "2026-12-05T08:01:57.767Z",
+  "node": "v24.18.1",
+  "nativeGroup": {
+    "id": "dsh-model-manager-p02",
+    "name": "dsh-model-manager-p02",
+    "models": [
+      {
+        "id": "p02-virtual",
+        "name": "P02 VirtualModel (local Mock)",
+        "reasoning": {
+          "efforts": [
+            {
+              "id": "medium",
+              "name": "Medium (fixture)"
+            },
+            {
+              "id": "high",
+              "name": "High (fixture)"
+            },
+            {
+              "id": "xhigh",
+              "name": "XHigh (fixture)"
+            }
+          ],
+          "defaultEffort": "high"
+        }
+      }
+    ]
+  },
+  "runs": [
+    {
+      "selection": {
+        "provider": "dsh-model-manager-p02",
+        "model": "p02-virtual",
+        "reasoningEffort": "medium",
+        "maxTokens": 256
+      },
+      "chunks": [
+        {
+          "type": "block-start",
+          "index": 0,
+          "blockType": "text"
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "P02 "
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "p02-model-medium ready."
+        },
+        {
+          "type": "block-end",
+          "index": 0,
+          "block": {
+            "type": "text",
+            "text": "P02 p02-model-medium ready."
+          }
+        },
+        {
+          "type": "finish",
+          "reason": {
+            "kind": "stop"
+          }
+        }
+      ],
+      "wire": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "headers": {
+          "host": "127.0.0.1:35745",
+          "connection": "keep-alive",
+          "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness) dsh-profile/web",
+          "content-type": "application/json",
+          "accept": "*/*",
+          "accept-language": "*",
+          "sec-fetch-mode": "cors",
+          "accept-encoding": "gzip, deflate",
+          "content-length": "125"
+        },
+        "body": {
+          "model": "p02-model-medium",
+          "messages": [
+            {
+              "role": "user",
+              "content": "P02 synthetic Host probe"
+            }
+          ],
+          "stream": true,
+          "max_tokens": 256
+        }
+      }
+    },
+    {
+      "selection": {
+        "provider": "dsh-model-manager-p02",
+        "model": "p02-virtual",
+        "reasoningEffort": "high",
+        "maxTokens": 256
+      },
+      "chunks": [
+        {
+          "type": "block-start",
+          "index": 0,
+          "blockType": "text"
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "P02 "
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "p02-model-high ready."
+        },
+        {
+          "type": "block-end",
+          "index": 0,
+          "block": {
+            "type": "text",
+            "text": "P02 p02-model-high ready."
+          }
+        },
+        {
+          "type": "finish",
+          "reason": {
+            "kind": "stop"
+          }
+        }
+      ],
+      "wire": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "headers": {
+          "host": "127.0.0.1:35745",
+          "connection": "keep-alive",
+          "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness) dsh-profile/web",
+          "content-type": "application/json",
+          "accept": "*/*",
+          "accept-language": "*",
+          "sec-fetch-mode": "cors",
+          "accept-encoding": "gzip, deflate",
+          "content-length": "123"
+        },
+        "body": {
+          "model": "p02-model-high",
+          "messages": [
+            {
+              "role": "user",
+              "content": "P02 synthetic Host probe"
+            }
+          ],
+          "stream": true,
+          "max_tokens": 256
+        }
+      }
+    },
+    {
+      "selection": {
+        "provider": "dsh-model-manager-p02",
+        "model": "p02-virtual",
+        "reasoningEffort": "xhigh",
+        "maxTokens": 256
+      },
+      "chunks": [
+        {
+          "type": "block-start",
+          "index": 0,
+          "blockType": "text"
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "P02 "
+        },
+        {
+          "type": "text-delta",
+          "index": 0,
+          "text": "p02-model-xhigh ready."
+        },
+        {
+          "type": "block-end",
+          "index": 0,
+          "block": {
+            "type": "text",
+            "text": "P02 p02-model-xhigh ready."
+          }
+        },
+        {
+          "type": "finish",
+          "reason": {
+            "kind": "stop"
+          }
+        }
+      ],
+      "wire": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "headers": {
+          "host": "127.0.0.1:35745",
+          "connection": "keep-alive",
+          "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness) dsh-profile/web",
+          "content-type": "application/json",
+          "accept": "*/*",
+          "accept-language": "*",
+          "sec-fetch-mode": "cors",
+          "accept-encoding": "gzip, deflate",
+          "content-length": "124"
+        },
+        "body": {
+          "model": "p02-model-xhigh",
+          "messages": [
+            {
+              "role": "user",
+              "content": "P02 synthetic Host probe"
+            }
+          ],
+          "stream": true,
+          "max_tokens": 256
+        }
+      }
+    }
+  ],
+  "preservation": {
+    "providerSettingsSha256": "19e337973471c73b80d262b3b91f5de8af1da14d402db09884b6a3f54721d0c5",
+    "originalCatalogSha256": "2bb0ae43137a4c9765af98aa7ec36f00f4d25ed9291712b0cec07e4a9b493200",
+    "defaultSelectionSha256": "5328f0b95585c29b65c0d95fddde3731984e41816ea45fcc8ce0ed430b82afe5",
+    "matchesDuringMount": true
+  },
+  "cleanup": {
+    "providerSettingsSha256": "19e337973471c73b80d262b3b91f5de8af1da14d402db09884b6a3f54721d0c5",
+    "originalCatalogSha256": "2bb0ae43137a4c9765af98aa7ec36f00f4d25ed9291712b0cec07e4a9b493200",
+    "defaultSelectionSha256": "5328f0b95585c29b65c0d95fddde3731984e41816ea45fcc8ce0ed430b82afe5",
+    "matchesBaseline": true,
+    "mockAbsent": true
+  },
+  "passed": true
+}

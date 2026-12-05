@@ -1,0 +1,928 @@
+{
+  "probe": "P02 native Agent selection → real Agent loop → Mock HTTP/SSE",
+  "installation": {
+    "name": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "node": "v24.18.1",
+    "loaded": [
+      {
+        "name": "@deepseek-ai/cordis",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+cordis@4.1.0_@deepseek-ai+cordis-plugin-include@1.1.0_@deepseek-ai+cordis-plugin-loader@1.1.0/node_modules/@deepseek-ai/cordis/lib/index.js",
+        "version": "4.1.0"
+      },
+      {
+        "name": "@deepseek-ai/dsh-llm",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-llm@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_@deepseek-ai+dsh-error@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-session",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-session@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_@deepseek-ai+dsh-error@0._93b5b71f35bf79ee6eda07b634b3ef9f/node_modules/@deepseek-ai/dsh-session/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-session-projection",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-session-projection@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_@deepseek-ai+d_263a3a99bb1eb3e174413e8558a96966/node_modules/@deepseek-ai/dsh-session-projection/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-agent",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-agent@0.2.2-rc.5_0ed64d44925d0c713f38f0da8dc986ac/node_modules/@deepseek-ai/dsh-agent/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-system-prompt",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-system-prompt@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_@deepseek-ai+dsh-ll_d89483ab4a3082342f74d550d5532ef2/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-tools",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-tools@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_@deepseek-ai+dsh-agent@0.2._0c9e84951de3b6c843c34fe86e0428ed/node_modules/@deepseek-ai/dsh-tools/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-tool-executor-native",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-tool-executor-native@0.2.2-rc.5_@deepseek-ai+cordis@4.1.0_@deepseek-ai_2fe7b795ccf15477c7a965e7865a9f8b/node_modules/@deepseek-ai/dsh-tool-executor-native/lib/index.js",
+        "version": "0.2.2-rc.5"
+      },
+      {
+        "name": "@deepseek-ai/dsh-agent-loop",
+        "entry": "/home/sunhao/.local/share/hdsl/instances/0.2.2-rc.5/dsh/node_modules/.pnpm/@deepseek-ai+dsh-agent-loop@0.2.2-rc.5_66051a451d729c22100e9d094fdd4f91/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+        "version": "0.2.2-rc.5"
+      }
+    ]
+  },
+  "seam": "ctx.agents.create / agent.model.select / agent.followup / agent.whenIdle",
+  "sessionId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c",
+  "isolation": {
+    "memoryOnly": true,
+    "controllerMounted": false,
+    "defaultModelServiceMounted": false,
+    "liveSessionAccess": false,
+    "profileAccess": false,
+    "externalModelCalls": false
+  },
+  "catalog": [
+    {
+      "provider": "dsh-model-manager-p02",
+      "id": "p02-virtual",
+      "name": "P02 VirtualModel (local Mock)",
+      "inputModalities": [
+        "text"
+      ]
+    }
+  ],
+  "metadata": {
+    "provider": "dsh-model-manager-p02",
+    "id": "p02-virtual",
+    "name": "P02 VirtualModel (local Mock)",
+    "inputModalities": [
+      "text"
+    ],
+    "context": {
+      "contextWindow": 8192
+    },
+    "defaultMaxTokens": 256,
+    "reasoning": {
+      "efforts": [
+        {
+          "id": "medium",
+          "name": "Medium (fixture)"
+        },
+        {
+          "id": "high",
+          "name": "High (fixture)"
+        },
+        {
+          "id": "xhigh",
+          "name": "XHigh (fixture)"
+        }
+      ],
+      "defaultEffort": "high"
+    }
+  },
+  "evidence": [
+    {
+      "effort": "medium",
+      "selected": {
+        "provider": "dsh-model-manager-p02",
+        "model": "p02-virtual",
+        "reasoningEffort": "medium"
+      },
+      "selectedBefore": {
+        "asOfSeq": 0,
+        "values": {
+          "modelSelection": {
+            "lastUsed": null,
+            "next": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "medium"
+            }
+          }
+        }
+      },
+      "selectedAfter": {
+        "asOfSeq": 11,
+        "values": {
+          "modelSelection": {
+            "lastUsed": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "medium"
+            },
+            "next": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "medium"
+            }
+          }
+        }
+      },
+      "selectionEvent": {
+        "type": "model/selection",
+        "seq": 0,
+        "time": 1796457949819,
+        "data": {
+          "provider": "dsh-model-manager-p02",
+          "model": "p02-virtual",
+          "reasoningEffort": "medium"
+        }
+      },
+      "requestHeaderEvent": {
+        "type": "request/header",
+        "seq": 7,
+        "time": 1796457949828,
+        "data": {
+          "header": {
+            "config": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "medium",
+              "maxTokens": 256
+            },
+            "adapterDefaults": {
+              "maxTokens": true
+            }
+          },
+          "reason": "initial"
+        }
+      },
+      "http": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "headers": {
+          "host": "127.0.0.1:44489",
+          "connection": "keep-alive",
+          "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness)",
+          "content-type": "application/json",
+          "accept": "*/*",
+          "accept-language": "*",
+          "sec-fetch-mode": "cors",
+          "accept-encoding": "gzip, deflate",
+          "content-length": "206"
+        },
+        "body": {
+          "model": "p02-model-medium",
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an AI agent powered by DeepSeek Harness."
+            },
+            {
+              "role": "user",
+              "content": "P02 native medium evidence"
+            }
+          ],
+          "stream": true,
+          "max_tokens": 256
+        }
+      },
+      "frames": [
+        {
+          "type": "start",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 1,
+          "turn": 1,
+          "step": 1
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 2,
+          "index": 0,
+          "time": 1796457949857,
+          "chunk": {
+            "type": "block-start",
+            "index": 0,
+            "blockType": "text"
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 3,
+          "index": 1,
+          "time": 1796457949858,
+          "chunk": {
+            "type": "text-delta",
+            "index": 0,
+            "text": "P02 "
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 4,
+          "index": 2,
+          "time": 1796457949858,
+          "chunk": {
+            "type": "text-delta",
+            "index": 0,
+            "text": "p02-model-medium ready."
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 5,
+          "index": 3,
+          "time": 1796457949858,
+          "chunk": {
+            "type": "block-end",
+            "index": 0,
+            "block": {
+              "type": "text",
+              "text": "P02 p02-model-medium ready."
+            }
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 6,
+          "index": 4,
+          "time": 1796457949858,
+          "chunk": {
+            "type": "finish",
+            "reason": {
+              "kind": "stop"
+            }
+          }
+        },
+        {
+          "type": "end",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "revision": 7,
+          "index": 5,
+          "outcome": {
+            "kind": "committed",
+            "eventType": "assistant/message",
+            "seq": 9
+          }
+        }
+      ],
+      "text": "P02 p02-model-medium ready.",
+      "assistantEvent": {
+        "type": "assistant/message",
+        "seq": 9,
+        "time": 1796457949859,
+        "data": {
+          "turn": 1,
+          "step": 1,
+          "message": {
+            "role": "assistant",
+            "content": [
+              {
+                "type": "text",
+                "text": "P02 p02-model-medium ready."
+              }
+            ],
+            "source": {
+              "kind": "model",
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual"
+            },
+            "id": "ef6775a2-ecd5-445d-9110-b7f9389c7e09"
+          },
+          "stream": [
+            {
+              "type": "chunk",
+              "time": 1796457949857,
+              "chunk": {
+                "type": "block-start",
+                "index": 0,
+                "blockType": "text"
+              }
+            },
+            {
+              "type": "text-chunks",
+              "time0": 1796457949858,
+              "index": 0,
+              "dt": [
+                0
+              ],
+              "texts": [
+                "P02 ",
+                "p02-model-medium ready."
+              ]
+            },
+            {
+              "type": "chunk",
+              "time": 1796457949858,
+              "chunk": {
+                "type": "block-end",
+                "index": 0,
+                "block": {
+                  "type": "text",
+                  "text": "P02 p02-model-medium ready."
+                }
+              }
+            },
+            {
+              "type": "chunk",
+              "time": 1796457949858,
+              "chunk": {
+                "type": "finish",
+                "reason": {
+                  "kind": "stop"
+                }
+              }
+            }
+          ]
+        },
+        "surfaceOp": "append"
+      },
+      "turnEnd": {
+        "type": "turn/end",
+        "seq": 11,
+        "time": 1796457949860,
+        "data": {
+          "turn": 1,
+          "reason": {
+            "kind": "completed"
+          }
+        }
+      }
+    },
+    {
+      "effort": "high",
+      "selected": {
+        "provider": "dsh-model-manager-p02",
+        "model": "p02-virtual",
+        "reasoningEffort": "high"
+      },
+      "selectedBefore": {
+        "asOfSeq": 12,
+        "values": {
+          "modelSelection": {
+            "lastUsed": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "medium"
+            },
+            "next": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "high"
+            }
+          }
+        }
+      },
+      "selectedAfter": {
+        "asOfSeq": 21,
+        "values": {
+          "modelSelection": {
+            "lastUsed": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "high"
+            },
+            "next": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "high"
+            }
+          }
+        }
+      },
+      "selectionEvent": {
+        "type": "model/selection",
+        "seq": 12,
+        "time": 1796457949861,
+        "data": {
+          "provider": "dsh-model-manager-p02",
+          "model": "p02-virtual",
+          "reasoningEffort": "high"
+        }
+      },
+      "requestHeaderEvent": {
+        "type": "request/header",
+        "seq": 18,
+        "time": 1796457949863,
+        "data": {
+          "header": {
+            "config": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "high",
+              "maxTokens": 256
+            },
+            "adapterDefaults": {
+              "maxTokens": true
+            }
+          },
+          "reason": "change"
+        }
+      },
+      "http": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "headers": {
+          "host": "127.0.0.1:44489",
+          "connection": "keep-alive",
+          "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness)",
+          "content-type": "application/json",
+          "accept": "*/*",
+          "accept-language": "*",
+          "sec-fetch-mode": "cors",
+          "accept-encoding": "gzip, deflate",
+          "content-length": "318"
+        },
+        "body": {
+          "model": "p02-model-high",
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an AI agent powered by DeepSeek Harness."
+            },
+            {
+              "role": "user",
+              "content": "P02 native medium evidence"
+            },
+            {
+              "role": "assistant",
+              "content": "P02 p02-model-medium ready."
+            },
+            {
+              "role": "user",
+              "content": "P02 native high evidence"
+            }
+          ],
+          "stream": true,
+          "max_tokens": 256
+        }
+      },
+      "frames": [
+        {
+          "type": "start",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 8,
+          "turn": 2,
+          "step": 1
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 9,
+          "index": 0,
+          "time": 1796457949866,
+          "chunk": {
+            "type": "block-start",
+            "index": 0,
+            "blockType": "text"
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 10,
+          "index": 1,
+          "time": 1796457949867,
+          "chunk": {
+            "type": "text-delta",
+            "index": 0,
+            "text": "P02 "
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 11,
+          "index": 2,
+          "time": 1796457949867,
+          "chunk": {
+            "type": "text-delta",
+            "index": 0,
+            "text": "p02-model-high ready."
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 12,
+          "index": 3,
+          "time": 1796457949867,
+          "chunk": {
+            "type": "block-end",
+            "index": 0,
+            "block": {
+              "type": "text",
+              "text": "P02 p02-model-high ready."
+            }
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 13,
+          "index": 4,
+          "time": 1796457949867,
+          "chunk": {
+            "type": "finish",
+            "reason": {
+              "kind": "stop"
+            }
+          }
+        },
+        {
+          "type": "end",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "revision": 14,
+          "index": 5,
+          "outcome": {
+            "kind": "committed",
+            "eventType": "assistant/message",
+            "seq": 19
+          }
+        }
+      ],
+      "text": "P02 p02-model-high ready.",
+      "assistantEvent": {
+        "type": "assistant/message",
+        "seq": 19,
+        "time": 1796457949867,
+        "data": {
+          "turn": 2,
+          "step": 1,
+          "message": {
+            "role": "assistant",
+            "content": [
+              {
+                "type": "text",
+                "text": "P02 p02-model-high ready."
+              }
+            ],
+            "source": {
+              "kind": "model",
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual"
+            },
+            "id": "32671b80-1fe2-4f49-8b64-28e342bd8d6f"
+          },
+          "stream": [
+            {
+              "type": "chunk",
+              "time": 1796457949866,
+              "chunk": {
+                "type": "block-start",
+                "index": 0,
+                "blockType": "text"
+              }
+            },
+            {
+              "type": "text-chunks",
+              "time0": 1796457949867,
+              "index": 0,
+              "dt": [
+                0
+              ],
+              "texts": [
+                "P02 ",
+                "p02-model-high ready."
+              ]
+            },
+            {
+              "type": "chunk",
+              "time": 1796457949867,
+              "chunk": {
+                "type": "block-end",
+                "index": 0,
+                "block": {
+                  "type": "text",
+                  "text": "P02 p02-model-high ready."
+                }
+              }
+            },
+            {
+              "type": "chunk",
+              "time": 1796457949867,
+              "chunk": {
+                "type": "finish",
+                "reason": {
+                  "kind": "stop"
+                }
+              }
+            }
+          ]
+        },
+        "surfaceOp": "append"
+      },
+      "turnEnd": {
+        "type": "turn/end",
+        "seq": 21,
+        "time": 1796457949867,
+        "data": {
+          "turn": 2,
+          "reason": {
+            "kind": "completed"
+          }
+        }
+      }
+    },
+    {
+      "effort": "xhigh",
+      "selected": {
+        "provider": "dsh-model-manager-p02",
+        "model": "p02-virtual",
+        "reasoningEffort": "xhigh"
+      },
+      "selectedBefore": {
+        "asOfSeq": 22,
+        "values": {
+          "modelSelection": {
+            "lastUsed": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "high"
+            },
+            "next": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "xhigh"
+            }
+          }
+        }
+      },
+      "selectedAfter": {
+        "asOfSeq": 31,
+        "values": {
+          "modelSelection": {
+            "lastUsed": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "xhigh"
+            },
+            "next": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "xhigh"
+            }
+          }
+        }
+      },
+      "selectionEvent": {
+        "type": "model/selection",
+        "seq": 22,
+        "time": 1796457949868,
+        "data": {
+          "provider": "dsh-model-manager-p02",
+          "model": "p02-virtual",
+          "reasoningEffort": "xhigh"
+        }
+      },
+      "requestHeaderEvent": {
+        "type": "request/header",
+        "seq": 28,
+        "time": 1796457949870,
+        "data": {
+          "header": {
+            "config": {
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual",
+              "reasoningEffort": "xhigh",
+              "maxTokens": 256
+            },
+            "adapterDefaults": {
+              "maxTokens": true
+            }
+          },
+          "reason": "change"
+        }
+      },
+      "http": {
+        "method": "POST",
+        "url": "/v1/chat/completions",
+        "headers": {
+          "host": "127.0.0.1:44489",
+          "connection": "keep-alive",
+          "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness)",
+          "content-type": "application/json",
+          "accept": "*/*",
+          "accept-language": "*",
+          "sec-fetch-mode": "cors",
+          "accept-encoding": "gzip, deflate",
+          "content-length": "432"
+        },
+        "body": {
+          "model": "p02-model-xhigh",
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an AI agent powered by DeepSeek Harness."
+            },
+            {
+              "role": "user",
+              "content": "P02 native medium evidence"
+            },
+            {
+              "role": "assistant",
+              "content": "P02 p02-model-medium ready."
+            },
+            {
+              "role": "user",
+              "content": "P02 native high evidence"
+            },
+            {
+              "role": "assistant",
+              "content": "P02 p02-model-high ready."
+            },
+            {
+              "role": "user",
+              "content": "P02 native xhigh evidence"
+            }
+          ],
+          "stream": true,
+          "max_tokens": 256
+        }
+      },
+      "frames": [
+        {
+          "type": "start",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 15,
+          "turn": 3,
+          "step": 1
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 16,
+          "index": 0,
+          "time": 1796457949875,
+          "chunk": {
+            "type": "block-start",
+            "index": 0,
+            "blockType": "text"
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 17,
+          "index": 1,
+          "time": 1796457949875,
+          "chunk": {
+            "type": "text-delta",
+            "index": 0,
+            "text": "P02 "
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 18,
+          "index": 2,
+          "time": 1796457949875,
+          "chunk": {
+            "type": "text-delta",
+            "index": 0,
+            "text": "p02-model-xhigh ready."
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 19,
+          "index": 3,
+          "time": 1796457949875,
+          "chunk": {
+            "type": "block-end",
+            "index": 0,
+            "block": {
+              "type": "text",
+              "text": "P02 p02-model-xhigh ready."
+            }
+          }
+        },
+        {
+          "type": "chunk",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 20,
+          "index": 4,
+          "time": 1796457949875,
+          "chunk": {
+            "type": "finish",
+            "reason": {
+              "kind": "stop"
+            }
+          }
+        },
+        {
+          "type": "end",
+          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "revision": 21,
+          "index": 5,
+          "outcome": {
+            "kind": "committed",
+            "eventType": "assistant/message",
+            "seq": 29
+          }
+        }
+      ],
+      "text": "P02 p02-model-xhigh ready.",
+      "assistantEvent": {
+        "type": "assistant/message",
+        "seq": 29,
+        "time": 1796457949875,
+        "data": {
+          "turn": 3,
+          "step": 1,
+          "message": {
+            "role": "assistant",
+            "content": [
+              {
+                "type": "text",
+                "text": "P02 p02-model-xhigh ready."
+              }
+            ],
+            "source": {
+              "kind": "model",
+              "provider": "dsh-model-manager-p02",
+              "model": "p02-virtual"
+            },
+            "id": "bd6bf404-d8d7-43f7-8104-ffe8703e68da"
+          },
+          "stream": [
+            {
+              "type": "chunk",
+              "time": 1796457949875,
+              "chunk": {
+                "type": "block-start",
+                "index": 0,
+                "blockType": "text"
+              }
+            },
+            {
+              "type": "text-chunks",
+              "time0": 1796457949875,
+              "index": 0,
+              "dt": [
+                0
+              ],
+              "texts": [
+                "P02 ",
+                "p02-model-xhigh ready."
+              ]
+            },
+            {
+              "type": "chunk",
+              "time": 1796457949875,
+              "chunk": {
+                "type": "block-end",
+                "index": 0,
+                "block": {
+                  "type": "text",
+                  "text": "P02 p02-model-xhigh ready."
+                }
+              }
+            },
+            {
+              "type": "chunk",
+              "time": 1796457949875,
+              "chunk": {
+                "type": "finish",
+                "reason": {
+                  "kind": "stop"
+                }
+              }
+            }
+          ]
+        },
+        "surfaceOp": "append"
+      },
+      "turnEnd": {
+        "type": "turn/end",
+        "seq": 31,
+        "time": 1796457949875,
+        "data": {
+          "turn": 3,
+          "reason": {
+            "kind": "completed"
+          }
+        }
+      }
+    }
+  ],
+  "cleanup": "Agent disposed; original provider list restored; local Context and Mock closed"
+}
