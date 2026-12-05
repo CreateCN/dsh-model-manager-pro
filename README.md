@@ -6,7 +6,14 @@
 
 ## 当前状态
 
-当前仅实现 [P01／#2](https://github.com/CreateCN/dsh-model-manager-pro/issues/2) 的 M0 技术验证：固定 DSH 0.2.2-rc.5，注册一个独立、零网络调用的 Mock 模型，并在真实 Host 原生模型目录验证可见。完整 MVP、三档路由、工具往返、设置恢复和 Go 客户端均留待后续工单。原创代码采用 MIT。
+[P01](docs/implementation/P01.md)、[P02](docs/implementation/P02.md)、[P03](docs/implementation/P03.md) 的技术验证已完成。[H01／#28](https://github.com/CreateCN/dsh-model-manager-pro/issues/28) 的 Host 模型目录覆盖层核心已在独立宿主源码 checkout 完成并通过验收；工单已关闭，详见 [H01 实施与验收记录](docs/implementation/H01.md)。完整 MVP 尚未完成，原生客户端接线 H02、持久发布与恢复 H03、P04 和 Go 实测等后续工作仍独立待验。原创代码采用 MIT。
+
+**当前运行版尚未安装 H01。** 当前 DSH 安装、用户 profile 和现有 GUI 均未应用宿主补丁；本项目安装命令也不会自动部署该宿主扩展。H01 的本地实现通过验收，不等于官方已合并、已发布或当前客户端已具备可见目录功能。
+
+- 宿主源码仓库：[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)。固定基线为 `dsh-v0.2.2-rc.5`（`9c2670d3bce5275e0d1610272958121af87787bb`）。
+- 本机隔离源码位置：`.agents/h01-host-source`；分支：`feat/h01-model-catalog-overlay`。该目录被 Git 忽略，不随本项目克隆分发；宿主实现仍为未提交改动。
+- 验收候选：`h01-rc5-f07517eea28f0df8`。**1781 项相关测试、8 项构建和 2 项聚合检查通过**，另有真实进程、TypeScript 回放及 Python SDK 冒烟证据。
+- [实施状态索引](docs/implementation/STATUS.md) · [变更日志](CHANGELOG.md) · [源码候选哈希清单](docs/evidence/H01-source-candidate.json)
 
 ## P01 快速验证
 

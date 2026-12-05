@@ -1,0 +1,346 @@
+{
+  "base": "9c2670d3bce5275e0d1610272958121af87787bb",
+  "tag": "dsh-v0.2.2-rc.5",
+  "branch": "feat/h01-model-catalog-overlay",
+  "candidateId": "h01-rc5-f07517eea28f0df8",
+  "sha256": "f07517eea28f0df81cd5d459bc59282a70472d8dbb88ecb1bb86d1b57d5d2751",
+  "files": [
+    {
+      "path": "docs/architecture.i18n.yaml",
+      "sha256": "68a63af845205191bf30143cc2979d61a1c8fbdef77df388920a05d3b6c60ee5",
+      "bytes": 1335
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "f7739cf601537e79d51bbe1b66c22a13625877f6933ec19c526e2368f4f6a8d5",
+      "bytes": 19065
+    },
+    {
+      "path": "docs/architecture.zh.md",
+      "sha256": "b6e30bbd1f04a0d1069278ee7b0a02fd1e5d01f3562bc3e4499cd24540013be1",
+      "bytes": 18763
+    },
+    {
+      "path": "docs/subsystems/llm-streaming.i18n.yaml",
+      "sha256": "5f2ee3bb6fe424f58e9c62dc554f82d3d962e6004024ae3745f65d6125a25b78",
+      "bytes": 2308
+    },
+    {
+      "path": "docs/subsystems/llm-streaming.md",
+      "sha256": "52d3aed952516c902ebb13b35ecbadb486390ee9e989ecda4ae94cc9f50aac13",
+      "bytes": 91617
+    },
+    {
+      "path": "docs/subsystems/llm-streaming.zh.md",
+      "sha256": "8b90aa9b2d81de0ca6ebd406a9f4e125aacf1fbad141122577561f97c42e8da8",
+      "bytes": 89871
+    },
+    {
+      "path": "docs/upgrade-guide/v0.2.2-rc.5/llm-generation-lifecycle/guide.i18n.yaml",
+      "sha256": "1f3374f4d6f2435a088f208ee48dc610b92ffdd2402a005d8a3628c2b7eefd3e",
+      "bytes": 654
+    },
+    {
+      "path": "docs/upgrade-guide/v0.2.2-rc.5/llm-generation-lifecycle/guide.md",
+      "sha256": "6b99e79e3e242ce5a031174520dd02c67242aa2e9dfcc1ec1bd11880656f0284",
+      "bytes": 2461
+    },
+    {
+      "path": "docs/upgrade-guide/v0.2.2-rc.5/llm-generation-lifecycle/guide.zh.md",
+      "sha256": "5f4a2f6fc32e5e2e6830293147da5229129bb896a255a8a6b37d90e65f68e50d",
+      "bytes": 2081
+    },
+    {
+      "path": "packages/core/agent-loop/src/agent.ts",
+      "sha256": "e53d184173b483e3ead6d62777c4ddae53b55bb17fce48870ed7ce7f03a53b3e",
+      "bytes": 31707
+    },
+    {
+      "path": "packages/core/agent-loop/tests/loop.spec.ts",
+      "sha256": "be0978b0a5be67fac7c3d70e4a4fad237e17f52f5ce6467a03b75dbd6cf210c1",
+      "bytes": 89473
+    },
+    {
+      "path": "packages/experimental/translator/src/deepseek.ts",
+      "sha256": "ebb8362a9c75252307602bc38a0c630824bfd64c235752679a09d8c8613f3dd0",
+      "bytes": 13808
+    },
+    {
+      "path": "packages/experimental/translator/tests/deepseek.spec.ts",
+      "sha256": "3907f35940f622279ebe63991aada141baa53a420fade248098b0c6acaa19242",
+      "bytes": 30822
+    },
+    {
+      "path": "packages/extensions/tool-cordis/src/api-catalog.ts",
+      "sha256": "016f3662940deee19fb9c06ba8c16904a4f5c9eaaf086234477a5dc7b9e98490",
+      "bytes": 799093
+    },
+    {
+      "path": "packages/llm/llm-deepseek-account/src/index.ts",
+      "sha256": "f5b67a835353f0c20f83d67334ab151806644e4c39913a77b46b56f451b36d65",
+      "bytes": 5825
+    },
+    {
+      "path": "packages/llm/llm-deepseek-account/tests/provider.spec.ts",
+      "sha256": "1d16902507623ef739585e25c2db3966909e3b778cc8d7acf18056d9f5160170",
+      "bytes": 15600
+    },
+    {
+      "path": "packages/llm/llm-deepseek-api-key/src/index.ts",
+      "sha256": "1da84940784251ed307f3d5a129af2dc4e8286d3358a409debb00c4734ab2093",
+      "bytes": 8237
+    },
+    {
+      "path": "packages/llm/llm-deepseek-api-key/tests/listing.spec.ts",
+      "sha256": "6ba883868be6896ca950800b9dac6ae779978ad1599fe69fcfbef186a2a58b36",
+      "bytes": 10594
+    },
+    {
+      "path": "packages/llm/llm-deepseek/README.i18n.yaml",
+      "sha256": "24b3a366f44a0d8a98ec708c228c56ec89e8c3c0828dd543e78071f6aa42c841",
+      "bytes": 3567
+    },
+    {
+      "path": "packages/llm/llm-deepseek/README.md",
+      "sha256": "e49e7434ed978e39cf5a975624c0e2a59b94a8402f5e94f12fff946da351345f",
+      "bytes": 30090
+    },
+    {
+      "path": "packages/llm/llm-deepseek/README.zh.md",
+      "sha256": "8b194687b97531dcd606fad84dc8525be336151ac150a1b5549ed20473354f05",
+      "bytes": 27822
+    },
+    {
+      "path": "packages/llm/llm-deepseek/src/host.ts",
+      "sha256": "20af5a0943279b60883a9b1a98f5fa3a307df976aa48140e55590b0c0c8e7e4c",
+      "bytes": 12146
+    },
+    {
+      "path": "packages/llm/llm-deepseek/src/index.ts",
+      "sha256": "7c2afa73872b23422a0046d09eb25bedd179c5d5b22f992c412e5185aeb5b899",
+      "bytes": 3142
+    },
+    {
+      "path": "packages/llm/llm-deepseek/src/types.ts",
+      "sha256": "13e2508a9db9179b1134cc18bdea6ed7343bb0106f549a67b00823c8c76eab28",
+      "bytes": 8423
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/account-routing.spec.ts",
+      "sha256": "1bbf57e55da45536107aaf1703536c3ac10e69af5ecd0aea773957bb8053ba87",
+      "bytes": 15393
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/adapter.spec.ts",
+      "sha256": "3e667674ec0fa6409cb7e79aadedc3fc0197d67571bb0facfeb16579b076a466",
+      "bytes": 39925
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/dependency-lifetime.spec.ts",
+      "sha256": "c1b6d7e10df0a3cc462ac40016b95b72f0a3b333b4e1c5792dcb6a91f02ba2b6",
+      "bytes": 7748
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/dynamic-config.spec.ts",
+      "sha256": "f9a6e763d503100129394030368e559f235324ddc39b6148ef0851ff85b00dd8",
+      "bytes": 13207
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/helpers.ts",
+      "sha256": "32e84cc37c7b1055135d52bf63793904519da3287b324bae12e20b03fdd8b860",
+      "bytes": 7398
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/managed-generation.spec.ts",
+      "sha256": "80a5d0b40ac825cf4c576c0d64a9eb2b75604e42e171a6f0c9da717a4b92920d",
+      "bytes": 2660
+    },
+    {
+      "path": "packages/llm/llm-deepseek/tests/runtime.spec.ts",
+      "sha256": "38fbe3ba81fcff606c35e91aa77e9efbbd4d202b427f83299f1732977925ea73",
+      "bytes": 101285
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/README.i18n.yaml",
+      "sha256": "251c8912f7f88501804914609ca08806222737535ceb313fa37867b3736a9eb6",
+      "bytes": 3953
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/README.md",
+      "sha256": "84e5194ca78c8b5a07611a150f9162dbbdd55d859d3a4d146fd7c967ed9123f5",
+      "bytes": 41236
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/README.zh.md",
+      "sha256": "5a342aa92cca68e5502c7c279e4832216d53481988d115b5f591eb9ace4192fe",
+      "bytes": 37516
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/src/adapter.ts",
+      "sha256": "8721b2cbf8215e625d88a321d996f5f0b7dfcf5cae80cdac17a08372b9edb108",
+      "bytes": 25513
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/src/auth.ts",
+      "sha256": "c8f13e6a302abb23e7df6431fdcd38f3fde43f61ccb21dbe467c916f4c59eeaf",
+      "bytes": 10489
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/src/index.ts",
+      "sha256": "80b8d7c214b957f520ee4413037dc85282b919e40177a1a429715887b28ca734",
+      "bytes": 18572
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/tests/adapter.spec.ts",
+      "sha256": "07484cb457628cff128991cdfacda8471d9c464ae025f5db34315424654ad11d",
+      "bytes": 50909
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/tests/dependency-lifetime.spec.ts",
+      "sha256": "929cb9e226e8d14e466df8fbb5160c53ee05e72901b14c87993f5202d5e4f75b",
+      "bytes": 9066
+    },
+    {
+      "path": "packages/llm/llm-pi-ai/tests/managed-catalog.spec.ts",
+      "sha256": "68e21d3e41f039dcf429ae22c84e24f527cf5b798d470dc343044163c7772e53",
+      "bytes": 21832
+    },
+    {
+      "path": "packages/llm/llm/README.i18n.yaml",
+      "sha256": "55bd172ad683c5caad4c205cc294009cbdd426d2b6788a3687192b09bc078553",
+      "bytes": 2374
+    },
+    {
+      "path": "packages/llm/llm/README.md",
+      "sha256": "7d2faa9cc33fcdd34ad9afab6b207de3dc014e8a056984d462806353352cf234",
+      "bytes": 26433
+    },
+    {
+      "path": "packages/llm/llm/README.zh.md",
+      "sha256": "92f87979ef460bd2d3872540c1eea3be498b6f405ad657b744fb24d78b85b23a",
+      "bytes": 24276
+    },
+    {
+      "path": "packages/llm/llm/src/adapter.ts",
+      "sha256": "c7e40c30e4338a7fedd8f5786214b57d11ada84b624491ffd35eaf56d9952552",
+      "bytes": 5498
+    },
+    {
+      "path": "packages/llm/llm/src/catalog-overlay.ts",
+      "sha256": "8984903a3e417df216a1eb3139db8379a8f7e3017c1ada56df5086acfc1b21f8",
+      "bytes": 11424
+    },
+    {
+      "path": "packages/llm/llm/src/catalog-source.ts",
+      "sha256": "dff0f09d6b9ed778c622db483f794b4b4508cbeb688f1545197055ee0f437efa",
+      "bytes": 4405
+    },
+    {
+      "path": "packages/llm/llm/src/catalog-types.ts",
+      "sha256": "eb88f430fcf615f7cb132d8280e6919f1592ed21e583c831fad327d1fcbac443",
+      "bytes": 2070
+    },
+    {
+      "path": "packages/llm/llm/src/catalog-virtual-adapter.ts",
+      "sha256": "9fccc61424ce099abdc8c3136ed0d858972c9402f59193a606cd2494ffb0cc35",
+      "bytes": 6438
+    },
+    {
+      "path": "packages/llm/llm/src/index.ts",
+      "sha256": "2af85cafeba474640ec776323deff0df05093200602ba5a07bd62cb432296f54",
+      "bytes": 78146
+    },
+    {
+      "path": "packages/llm/llm/tests/catalog-composition.spec.ts",
+      "sha256": "b4d085de95d4e016e261dce056c2da19091c0c5d1a9117813fc317438b639048",
+      "bytes": 9989
+    },
+    {
+      "path": "packages/llm/llm/tests/catalog-overlay.spec.ts",
+      "sha256": "45157d37598011cfc8c297a12c0ce48bfc7d0913a5d1385d1c336e8b4e83d192",
+      "bytes": 44705
+    },
+    {
+      "path": "packages/llm/llm/tests/catalog-process.e2e.ts",
+      "sha256": "48f9b2089ca168a834460ee1868c6b6c13b6fcffcfff11dfef4f4e1e5d53aeab",
+      "bytes": 3126
+    },
+    {
+      "path": "packages/llm/llm/tests/catalog-refresh.spec.ts",
+      "sha256": "23797a9991786e77ff4a59f24a7b4c8c58d6fdca4fe7d8bbbb3b7a1db0c14582",
+      "bytes": 8074
+    },
+    {
+      "path": "packages/llm/llm/tests/catalog-source.spec.ts",
+      "sha256": "25162285bc62cb7fb001e60bed9fed471e1540444a1fbeeddb93f667a6670351",
+      "bytes": 6654
+    },
+    {
+      "path": "packages/llm/llm/tests/catalog-virtual-adapter.spec.ts",
+      "sha256": "99606537ac4458309a9e2a52ad0065b8ecb2f0451b40fd5815b215f40423464d",
+      "bytes": 14723
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/adapter.ts",
+      "sha256": "8ba396e9eea0bed7a6af3f9922b18c635e95661dcb026c40ff2ee458ef3a9bb3",
+      "bytes": 1073
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/composition.ts",
+      "sha256": "eef650fd240c53983300a0f0cb2a0e3694a97181d971416600db519a0f0c5f65",
+      "bytes": 1936
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/cordis.yml",
+      "sha256": "445cef2ad7663884b50b0f2faee5ae89b92e50e5ad5b08a88c9674e10e4dcc7a",
+      "bytes": 656
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/overlay.ts",
+      "sha256": "0a1cb89d582914b286e37c681215b4e97dec55aa107a8303abf13e625c7d1294",
+      "bytes": 1959
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/process-control.ts",
+      "sha256": "9aa913ade8f37a0a638b6519ac9a622eaff3b0c287245b6f35144dd715b4397c",
+      "bytes": 5708
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/process-overlay.ts",
+      "sha256": "5de1fb1a9d05133cbf21b77f296409b940005a0d07938f01e01662e69a25ed46",
+      "bytes": 1084
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/process-source.ts",
+      "sha256": "b1f5539c693b9aa861345ead959d96b3f17e679079ed41d207ac1327fa11bc11",
+      "bytes": 2638
+    },
+    {
+      "path": "packages/llm/llm/tests/fixtures/catalog-overlay/source.ts",
+      "sha256": "e5a33ffb93c71ed5a235d432a121eddc02ffb1071e59389f49be635c68a4e2d6",
+      "bytes": 1050
+    },
+    {
+      "path": "packages/session/session-title-llm/src/index.ts",
+      "sha256": "8b2906bd6691e11f243f8c4d8981bbe68bf4be3adcafb9c5ea9b07d6da77edee",
+      "bytes": 11990
+    },
+    {
+      "path": "packages/session/session-title-llm/tests/llm.spec.ts",
+      "sha256": "9893202d1ed3ca764b1f3473aefebcc3d5a8939fcb82afc5a7333f8ca2ff1ffb",
+      "bytes": 23874
+    },
+    {
+      "path": "scripts/gen-cordis-catalog.ts",
+      "sha256": "91df8d26a4123f0d53211580f5808c4ecb8bff1b9da4b1fff523f037c6f9795f",
+      "bytes": 76647
+    },
+    {
+      "path": "scripts/type-equiv.manifest.json",
+      "sha256": "ea784a9cd820dccfab98a8f186710913a0853777d89c9237fc2cb5f75a8c6656",
+      "bytes": 94600
+    }
+  ],
+  "uncommitted": true,
+  "status": "H01 accepted in isolated checkout; not committed or installed"
+}
