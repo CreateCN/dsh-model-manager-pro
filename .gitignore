@@ -1,0 +1,21 @@
+# Local agent state and credentials
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+
+# Private project planning document (keep locally)
+/DSH Model Manager｜项目根文档与开发计划.docx
+
+# Local reference checkouts
+/references/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Office temporary files
+~$*
