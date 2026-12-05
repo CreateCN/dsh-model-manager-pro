@@ -53,7 +53,7 @@
     ]
   },
   "seam": "ctx.agents.create / agent.model.select / agent.followup / agent.whenIdle",
-  "sessionId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c",
+  "sessionId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38",
   "isolation": {
     "memoryOnly": true,
     "controllerMounted": false,
@@ -142,7 +142,7 @@
       "selectionEvent": {
         "type": "model/selection",
         "seq": 0,
-        "time": 1796457949819,
+        "time": 1796458170555,
         "data": {
           "provider": "dsh-model-manager-p02",
           "model": "p02-virtual",
@@ -152,7 +152,7 @@
       "requestHeaderEvent": {
         "type": "request/header",
         "seq": 7,
-        "time": 1796457949828,
+        "time": 1796458170564,
         "data": {
           "header": {
             "config": {
@@ -172,7 +172,7 @@
         "method": "POST",
         "url": "/v1/chat/completions",
         "headers": {
-          "host": "127.0.0.1:44489",
+          "host": "127.0.0.1:39973",
           "connection": "keep-alive",
           "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness)",
           "content-type": "application/json",
@@ -201,17 +201,17 @@
       "frames": [
         {
           "type": "start",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 1,
           "turn": 1,
           "step": 1
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 2,
           "index": 0,
-          "time": 1796457949857,
+          "time": 1796458170593,
           "chunk": {
             "type": "block-start",
             "index": 0,
@@ -220,10 +220,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 3,
           "index": 1,
-          "time": 1796457949858,
+          "time": 1796458170593,
           "chunk": {
             "type": "text-delta",
             "index": 0,
@@ -232,10 +232,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 4,
           "index": 2,
-          "time": 1796457949858,
+          "time": 1796458170593,
           "chunk": {
             "type": "text-delta",
             "index": 0,
@@ -244,10 +244,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 5,
           "index": 3,
-          "time": 1796457949858,
+          "time": 1796458170593,
           "chunk": {
             "type": "block-end",
             "index": 0,
@@ -259,10 +259,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 6,
           "index": 4,
-          "time": 1796457949858,
+          "time": 1796458170593,
           "chunk": {
             "type": "finish",
             "reason": {
@@ -272,7 +272,7 @@
         },
         {
           "type": "end",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:1",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:1",
           "revision": 7,
           "index": 5,
           "outcome": {
@@ -286,7 +286,7 @@
       "assistantEvent": {
         "type": "assistant/message",
         "seq": 9,
-        "time": 1796457949859,
+        "time": 1796458170594,
         "data": {
           "turn": 1,
           "step": 1,
@@ -303,12 +303,12 @@
               "provider": "dsh-model-manager-p02",
               "model": "p02-virtual"
             },
-            "id": "ef6775a2-ecd5-445d-9110-b7f9389c7e09"
+            "id": "1781600c-e58b-4e53-8847-08298fcb23a5"
           },
           "stream": [
             {
               "type": "chunk",
-              "time": 1796457949857,
+              "time": 1796458170593,
               "chunk": {
                 "type": "block-start",
                 "index": 0,
@@ -317,7 +317,7 @@
             },
             {
               "type": "text-chunks",
-              "time0": 1796457949858,
+              "time0": 1796458170593,
               "index": 0,
               "dt": [
                 0
@@ -329,7 +329,7 @@
             },
             {
               "type": "chunk",
-              "time": 1796457949858,
+              "time": 1796458170593,
               "chunk": {
                 "type": "block-end",
                 "index": 0,
@@ -341,7 +341,7 @@
             },
             {
               "type": "chunk",
-              "time": 1796457949858,
+              "time": 1796458170593,
               "chunk": {
                 "type": "finish",
                 "reason": {
@@ -356,7 +356,7 @@
       "turnEnd": {
         "type": "turn/end",
         "seq": 11,
-        "time": 1796457949860,
+        "time": 1796458170595,
         "data": {
           "turn": 1,
           "reason": {
@@ -409,7 +409,7 @@
       "selectionEvent": {
         "type": "model/selection",
         "seq": 12,
-        "time": 1796457949861,
+        "time": 1796458170596,
         "data": {
           "provider": "dsh-model-manager-p02",
           "model": "p02-virtual",
@@ -419,7 +419,7 @@
       "requestHeaderEvent": {
         "type": "request/header",
         "seq": 18,
-        "time": 1796457949863,
+        "time": 1796458170598,
         "data": {
           "header": {
             "config": {
@@ -439,7 +439,7 @@
         "method": "POST",
         "url": "/v1/chat/completions",
         "headers": {
-          "host": "127.0.0.1:44489",
+          "host": "127.0.0.1:39973",
           "connection": "keep-alive",
           "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness)",
           "content-type": "application/json",
@@ -476,17 +476,17 @@
       "frames": [
         {
           "type": "start",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 8,
           "turn": 2,
           "step": 1
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 9,
           "index": 0,
-          "time": 1796457949866,
+          "time": 1796458170602,
           "chunk": {
             "type": "block-start",
             "index": 0,
@@ -495,10 +495,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 10,
           "index": 1,
-          "time": 1796457949867,
+          "time": 1796458170602,
           "chunk": {
             "type": "text-delta",
             "index": 0,
@@ -507,10 +507,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 11,
           "index": 2,
-          "time": 1796457949867,
+          "time": 1796458170602,
           "chunk": {
             "type": "text-delta",
             "index": 0,
@@ -519,10 +519,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 12,
           "index": 3,
-          "time": 1796457949867,
+          "time": 1796458170602,
           "chunk": {
             "type": "block-end",
             "index": 0,
@@ -534,10 +534,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 13,
           "index": 4,
-          "time": 1796457949867,
+          "time": 1796458170602,
           "chunk": {
             "type": "finish",
             "reason": {
@@ -547,7 +547,7 @@
         },
         {
           "type": "end",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:2",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:2",
           "revision": 14,
           "index": 5,
           "outcome": {
@@ -561,7 +561,7 @@
       "assistantEvent": {
         "type": "assistant/message",
         "seq": 19,
-        "time": 1796457949867,
+        "time": 1796458170602,
         "data": {
           "turn": 2,
           "step": 1,
@@ -578,12 +578,12 @@
               "provider": "dsh-model-manager-p02",
               "model": "p02-virtual"
             },
-            "id": "32671b80-1fe2-4f49-8b64-28e342bd8d6f"
+            "id": "672a6652-7fa3-4a82-b3ac-e485157c9f6d"
           },
           "stream": [
             {
               "type": "chunk",
-              "time": 1796457949866,
+              "time": 1796458170602,
               "chunk": {
                 "type": "block-start",
                 "index": 0,
@@ -592,7 +592,7 @@
             },
             {
               "type": "text-chunks",
-              "time0": 1796457949867,
+              "time0": 1796458170602,
               "index": 0,
               "dt": [
                 0
@@ -604,7 +604,7 @@
             },
             {
               "type": "chunk",
-              "time": 1796457949867,
+              "time": 1796458170602,
               "chunk": {
                 "type": "block-end",
                 "index": 0,
@@ -616,7 +616,7 @@
             },
             {
               "type": "chunk",
-              "time": 1796457949867,
+              "time": 1796458170602,
               "chunk": {
                 "type": "finish",
                 "reason": {
@@ -631,7 +631,7 @@
       "turnEnd": {
         "type": "turn/end",
         "seq": 21,
-        "time": 1796457949867,
+        "time": 1796458170603,
         "data": {
           "turn": 2,
           "reason": {
@@ -684,7 +684,7 @@
       "selectionEvent": {
         "type": "model/selection",
         "seq": 22,
-        "time": 1796457949868,
+        "time": 1796458170603,
         "data": {
           "provider": "dsh-model-manager-p02",
           "model": "p02-virtual",
@@ -694,7 +694,7 @@
       "requestHeaderEvent": {
         "type": "request/header",
         "seq": 28,
-        "time": 1796457949870,
+        "time": 1796458170605,
         "data": {
           "header": {
             "config": {
@@ -714,7 +714,7 @@
         "method": "POST",
         "url": "/v1/chat/completions",
         "headers": {
-          "host": "127.0.0.1:44489",
+          "host": "127.0.0.1:39973",
           "connection": "keep-alive",
           "user-agent": "deepseek-harness/0.2.2-rc.5 (+https://github.com/deepseek-ai/deepseek-harness)",
           "content-type": "application/json",
@@ -759,17 +759,17 @@
       "frames": [
         {
           "type": "start",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 15,
           "turn": 3,
           "step": 1
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 16,
           "index": 0,
-          "time": 1796457949875,
+          "time": 1796458170608,
           "chunk": {
             "type": "block-start",
             "index": 0,
@@ -778,10 +778,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 17,
           "index": 1,
-          "time": 1796457949875,
+          "time": 1796458170608,
           "chunk": {
             "type": "text-delta",
             "index": 0,
@@ -790,10 +790,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 18,
           "index": 2,
-          "time": 1796457949875,
+          "time": 1796458170608,
           "chunk": {
             "type": "text-delta",
             "index": 0,
@@ -802,10 +802,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 19,
           "index": 3,
-          "time": 1796457949875,
+          "time": 1796458170608,
           "chunk": {
             "type": "block-end",
             "index": 0,
@@ -817,10 +817,10 @@
         },
         {
           "type": "chunk",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 20,
           "index": 4,
-          "time": 1796457949875,
+          "time": 1796458170608,
           "chunk": {
             "type": "finish",
             "reason": {
@@ -830,7 +830,7 @@
         },
         {
           "type": "end",
-          "attemptId": "p02-native-selection-744ce3ff-9f07-47a5-a3a2-e1b478caac5c:3",
+          "attemptId": "p02-native-selection-39e7cfcc-3785-4c85-8506-251a5a295f38:3",
           "revision": 21,
           "index": 5,
           "outcome": {
@@ -844,7 +844,7 @@
       "assistantEvent": {
         "type": "assistant/message",
         "seq": 29,
-        "time": 1796457949875,
+        "time": 1796458170608,
         "data": {
           "turn": 3,
           "step": 1,
@@ -861,12 +861,12 @@
               "provider": "dsh-model-manager-p02",
               "model": "p02-virtual"
             },
-            "id": "bd6bf404-d8d7-43f7-8104-ffe8703e68da"
+            "id": "53aa29a1-ae7f-4910-af68-26009bdfabce"
           },
           "stream": [
             {
               "type": "chunk",
-              "time": 1796457949875,
+              "time": 1796458170608,
               "chunk": {
                 "type": "block-start",
                 "index": 0,
@@ -875,7 +875,7 @@
             },
             {
               "type": "text-chunks",
-              "time0": 1796457949875,
+              "time0": 1796458170608,
               "index": 0,
               "dt": [
                 0
@@ -887,7 +887,7 @@
             },
             {
               "type": "chunk",
-              "time": 1796457949875,
+              "time": 1796458170608,
               "chunk": {
                 "type": "block-end",
                 "index": 0,
@@ -899,7 +899,7 @@
             },
             {
               "type": "chunk",
-              "time": 1796457949875,
+              "time": 1796458170608,
               "chunk": {
                 "type": "finish",
                 "reason": {
@@ -914,7 +914,7 @@
       "turnEnd": {
         "type": "turn/end",
         "seq": 31,
-        "time": 1796457949875,
+        "time": 1796458170609,
         "data": {
           "turn": 3,
           "reason": {

@@ -30,4 +30,10 @@
 
 ## 审查与完整性
 
-双轴审查及干净提交快照验证在提交前完成后补充结果。开始实施前原有 13 个修改/未跟踪文件已逐字节备份；当前哈希保持相同，不纳入 P02 提交。PR #23 的 state/head/updatedAt 均保持原样。
+- Standards 独立审查：明确规范违规 0；低优先级测试搭建去重建议 1，作为后续维护，不共享生产路由期望值。
+- Spec 初审发现取消 yield 边界 P2，修复于 `e38f3d0`；独立复核 15 项 P02、全量 29 项及原生脚本通过，最终阻断 0。
+- 从 `git archive e38f3d0` 创建干净快照，使用工作区内 npm cache 完成 `npm ci --ignore-scripts`、typecheck、build、29 项测试、format、P01 Host 和 P02 native 全部通过。`npm pack --dry-run --json` 检查 23 个文件，不含私有 docx、`.agents`、tests、scripts 或 node_modules；不执行发布。
+- 默认 npm cache 位于只读用户目录，第一次 clean install/pack 返回 EROFS；改用快照内 `.npm-cache` 后完成。不把环境失败当作成功测试。
+- 最终重建后重新运行原生脚本及真实 Host probe，三档全过；官方管理器再次移除 inspector，`application: applied`。日志中的现有 peer/deprecation 警告不作为新功能结果。
+
+开始实施前原有 13 个修改/未跟踪文件已逐字节备份；最终哈希保持相同，不纳入 P02 提交。PR #23 的 state/head/updatedAt 均保持原样。
