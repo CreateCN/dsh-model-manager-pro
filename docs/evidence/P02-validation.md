@@ -7,7 +7,7 @@
 - 实测：2026-12-05，Linux，Node 24.18.1、npm 12.0.2、TypeScript 5.9.3、Prettier 3.6.2。
 - Host/LLM/Agent/Session：DSH 0.2.2-rc.5；Cordis 4.1.0。原生脚本逐包验证版本，解析路径记录在其 JSON。
 - `npm run typecheck`、`npm run build`：通过。
-- `npm test`：27 项通过（原有 14 项＋P02 13 项）。
+- `npm test`：29 项通过（原有 14 项＋P02 15 项）。
 - `npm run format:check`、`git diff --check`：通过。
 - `npm run test:host`：原 P01 正常文本、正常 stop、清理通过。
 - `node --experimental-strip-types scripts/p02-native-selection.ts`：三档原生选择、实际请求、流式返回和会话清理通过；[原生证据](P02-native-selection.json)。
@@ -17,7 +17,7 @@
 
 1. 原生目录元数据测试最初因 P02 模块缺失失败；最小 Adapter 后通过。
 2. medium wire/stream 测试初始返回 `UNSUPPORTED_OPTION`，构建真实 Chat Completions/分段 SSE 后通过。
-3. 取消回归发现一次读取已缓存的多条 SSE 会在 aborted 后继续输出 stop；每条事件消费前检查 signal 后通过。
+3. 取消回归发现一次读取已缓存的多条 SSE 会在 aborted 后继续输出 stop；每条事件消费前检查 signal 后通过。审查期间再补 block-start/block-end 边界红测，修复同一事件多次 yield 之间的取消检查，两条边界回归转绿。
 4. 真实 Agent 传递空 `toolHistory`，初始被当作工具支持请求报错；新增空历史 red test，改为只拦截非空工具/更新后通过。
 5. 高/xhigh/缺省、未知 effort/model、HTTP 503、截断、非法 JSON、length、非空工具及生命周期共同验证正常/非正常退出分离。
 

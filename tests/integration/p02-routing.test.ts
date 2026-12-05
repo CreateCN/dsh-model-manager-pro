@@ -208,6 +208,38 @@ test("P02 cancellation after a text delta terminates as aborted", async (t) => {
   );
 });
 
+for (const boundary of ["block-start", "block-end"] as const) {
+  test(`P02 cancellation at ${boundary} emits no later normal content or stop`, async (t) => {
+    const gateway = await startMockGateway();
+    t.after(() => gateway.close());
+    const ctx = new Context();
+    t.after(() => ctx.fiber.dispose());
+    await ctx.plugin(LlmRuntime);
+    await ctx.plugin(plugin, { endpoint: gateway.endpoint });
+    const call = await ctx.llm.prepareCall({
+      provider: "dsh-model-manager-p02",
+      model: "p02-virtual",
+    });
+    const controller = new AbortController();
+    const chunks = [];
+    for await (const chunk of call.stream({
+      ...call.config,
+      messages: [],
+      signal: controller.signal,
+    })) {
+      chunks.push(chunk);
+      if (chunk.type === boundary) controller.abort();
+    }
+    const boundaryIndex = chunks.findIndex((chunk) => chunk.type === boundary);
+    assert.ok(boundaryIndex >= 0);
+    assert.equal(chunks.length, boundaryIndex + 2);
+    const terminal = chunks.at(-1);
+    assert.ok(
+      terminal?.type === "finish" && terminal.reason.kind === "aborted",
+    );
+  });
+}
+
 test("P02 accepts empty native tool history without enabling tools", async (t) => {
   const gateway = await startMockGateway();
   t.after(() => gateway.close());

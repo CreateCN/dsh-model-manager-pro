@@ -73,6 +73,7 @@ export async function* streamP02Chat(
       if (!started || ended === undefined)
         throw new LlmError("P02 incomplete stream", "TRANSPORT");
       yield { type: "block-end", index: 0, block: { type: "text", text } };
+      options.signal?.throwIfAborted();
       yield {
         type: "finish",
         reason: { kind: ended === "length" ? "max-tokens" : "stop" },
@@ -119,6 +120,7 @@ export async function* streamP02Chat(
         if (!started) {
           started = true;
           yield { type: "block-start", index: 0, blockType: "text" };
+          options.signal?.throwIfAborted();
         }
         text += delta.content;
         yield { type: "text-delta", index: 0, text: delta.content };
