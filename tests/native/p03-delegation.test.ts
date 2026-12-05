@@ -223,7 +223,7 @@ test("P03 leaves original Provider callable and removes only its virtual route",
 });
 
 test("P03 discards mismatched replay ownership without exposing it to original Provider", async (t) => {
-  const { ctx } = await setup(t);
+  const { ctx, gateway } = await setup(t);
   let delegated: unknown;
   ctx.on(
     "llm/stream",
@@ -271,6 +271,10 @@ test("P03 discards mismatched replay ownership without exposing it to original P
   // The inner waterfall sees the caller view, before the native final boundary
   // strips cross-adapter replay. Wire never serializes the synthetic marker.
   assert.ok(delegated);
+  assert.equal(
+    JSON.stringify(gateway.requests).includes("should-not-forward"),
+    false,
+  );
   assert.equal(assistant.source.provider, p03.name);
 });
 
@@ -299,15 +303,8 @@ test("P03 nested waterfalls see both routes without mutating frozen input", asyn
 });
 
 test("P03 preserves tool correlation, usage and wrapped same-route replay through original Provider", async (t) => {
-  const gateway = await startP03Gateway();
-  t.after(() => gateway.close());
-  const fixture = await createP03Fixture(gateway.endpoint);
-  t.after(() => fixture.cleanup());
-  gateway.expectKey(fixture.initialKey);
-  await fixture.ctx.plugin(p03, {
-    provider: "p03-original",
-    model: "p03-wire-model",
-  });
+  const fixture = await setup(t);
+  const { gateway } = fixture;
   const replaySeen: unknown[] = [];
   fixture.ctx.on(
     "llm/stream",
@@ -435,15 +432,8 @@ test("P03 preserves tool correlation, usage and wrapped same-route replay throug
 });
 
 test("P03 delegates native effort to original Provider with fixed wire model and credential reference", async (t) => {
-  const gateway = await startP03Gateway();
-  t.after(() => gateway.close());
-  const fixture = await createP03Fixture(gateway.endpoint);
-  t.after(() => fixture.cleanup());
-  gateway.expectKey(fixture.initialKey);
-  await fixture.ctx.plugin(p03, {
-    provider: "p03-original",
-    model: "p03-wire-model",
-  });
+  const fixture = await setup(t);
+  const { gateway } = fixture;
   const call = await fixture.ctx.llm.prepareCall({
     provider: "dsh-model-manager-p03",
     model: "p03-virtual",
